@@ -15,7 +15,7 @@ The calibration procedure for the error in commanded current is based on the cur
 
 |                  | Min      | Max   | Average |
 | ---------------- |:--------:|:-----:|:-------:|
-| Feedback error   | -20 mA   | 19 mA | -3 mA   |
+| Feedback error   | -20 mA   | 38 mA |  2 mA   |
 
 This can be observed using sawRobot1394IOQtConsole. Enable all boards, but turn off each actuator. Since the actuators are off, the current is necessarily zero, and the current feedback it displays is the measurement error.
 
