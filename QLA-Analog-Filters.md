@@ -17,7 +17,7 @@ With these values, and gain K=1, we get m=1 (see formula in Application Note).
 
 All QLA versions use capacitor value C = 0.047 uF. With n = sqrt(2), n^2*C = 2C, which is 0.094 uF (we are using 0.1 uF).
 
-Since m=1, the resistor values are equal and are used to set the filter cutoff frequency. For a cutoff frequency of Fc, the value of R is given by R = 1/(2*PI*Fc*m*n*C) = 2.39446*10^6/Fc. Note that this is an approximation, since the caps are not exactly the correct values. It may be a little more accurate to use an average value for C:  C_avg = (0.047 + 0.1/2)/2 = 0.0485 uF. In this case, R = 2.3204*10^6/Fc.
+Since m=1, the resistor values are equal and are used to set the filter cutoff frequency. For a cutoff frequency of Fc, the value of R is given by R = 1/(2\*PI\*Fc\*m\*n\*C) = 2.39446\*10^6/Fc. Note that this is an approximation, since the caps are not exactly the correct values. It may be a little more accurate to use an average value for C:  C_avg = (0.047 + 0.1/2)/2 = 0.0485 uF. In this case, R = 2.3204\*10^6/Fc.
 
 ### Potentiometer Filter, 60 Hz cutoff frequency
 
