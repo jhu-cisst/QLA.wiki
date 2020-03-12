@@ -9,3 +9,28 @@ In addition to the cutoff frequency, the other design parameters are the gain (K
 
 The filter design uses the "Non Equal C Sallen-Key Filter Methodology" presented in Appendix B of the reference Application Note, which is presented in Figure 8 (from the Application Note).
 ![Sallen-Key Filter](assets/Sallen-Key-Filter.png)  
+
+## Potentiometer Filter Design
+
+For a Butterworth filter, Q = 0.707, or sqrt(2)/2. The design intent is to set n = sqrt(2) so that (n/Q)^2 = 4.
+With these values, and gain K=1, we get m=1 (see formula in Application Note).
+
+All QLA versions use capacitor value C = 0.047 uF. With n = sqrt(2), n^2*C = 2C, which is 0.094 uF (we are using 0.1 uF).
+
+Since m=1, the resistor values are equal and are used to set the filter cutoff frequency. For a cutoff frequency of Fc, the value of R is given by R = 1/(2*PI*Fc*m*n*C) = 2.39446*10^6/Fc. Note that this is an approximation, since the caps are not exactly the correct values. It may be a little more accurate to use an average value for C:  C_avg = (0.047 + 0.1/2)/2 = 0.0485 uF. In this case, R = 2.3204*10^6/Fc.
+
+### Potentiometer Filter, 60 Hz cutoff frequency
+
+This design is used prior to QLA Rev 1.4b.
+
+R = 2.3204*10^6/60 = 38.7K (Design uses 39.2K)
+
+### Potentiometer Filter, 5 kHz cutoff frequency
+
+This design is used in QLA Rev 1.4b+.
+
+R = 2.3204*10^6/5000 = 464 Ohm (Design uses 464 Ohm).
+
+## Motor Current Filter Design
+
+For a Bessel Filter, Q = 0.577 (perhaps sqrt(3)/3) and the cutoff frequency must be multiplied by 1.274.
