@@ -21,9 +21,10 @@ Since m=1, the resistor values are equal and are used to set the filter cutoff f
 
 ### Potentiometer Filter, 60 Hz cutoff frequency
 
+![Potentiometer Filter, 60 Hz](assets/QLA-Pot-Filter-60Hz.png)
 This design is used prior to QLA Rev 1.4b.<br>
 R = 2.3204*10^6/60 = 38.7K (Design uses 39.2K)
-![Potentiometer Filter, 60 Hz](assets/QLA-Pot-Filter-60Hz.png)
+
 
 ### Potentiometer Filter, 5 kHz cutoff frequency
 
