@@ -21,15 +21,13 @@ Since m=1, the resistor values are equal and are used to set the filter cutoff f
 
 ### Potentiometer Filter, 60 Hz cutoff frequency
 
-This design is used prior to QLA Rev 1.4b.
-
+This design is used prior to QLA Rev 1.4b.<br>
 R = 2.3204*10^6/60 = 38.7K (Design uses 39.2K)
 ![Potentiometer Filter, 60 Hz](assets/QLA-Pot-Filter-60Hz.png)
 
 ### Potentiometer Filter, 5 kHz cutoff frequency
 
-This design is used in QLA Rev 1.4b+.
-
+This design is used in QLA Rev 1.4b+.<br>
 R = 2.3204*10^6/5000 = 464 Ohm (Design uses 464 Ohm).
 ![Potentiometer Filter, 5kHz](assets/QLA-Pot-Filter-5kHz.png)
 
@@ -45,10 +43,8 @@ Since m=1, the resistor values are equal and are used to set the filter cutoff f
 
 ### Motor Current Filter, 60 Hz cutoff frequency
 
-This design is used for all versions of QLA.
-
-R = 1.591\*10^6/60 = 26.5K (Design uses 26.7K)
-
+This design is used for all versions of QLA.<br>
+R = 1.591\*10^6/60 = 26.5K (Design uses 26.7K)<br>
 R = 1.51313\*10^6/60 = 25.2K (Design uses 26.7K)
 ![Motor Current Filter, 60 Hz](assets/QLA-Motor-Current-Filter-60Hz.png)
 
