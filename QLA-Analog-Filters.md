@@ -55,10 +55,20 @@ R = 1.591\*10^6/60 = 26.5K (Design uses 26.7K)
 
 R = 1.51313\*10^6/60 = 25.2K (Design uses 26.7K)
 
-### Motor Current Filter, 5 kHz cutoff frequency
+### Motor Current Filter, higher cutoff frequency
 
 This design is currently being tested.
+
+For 5 kHz:
 
 R = 1.591\*10^6/5000 = 318 Ohm (Can use 316 Ohm)
 
 R = 1.51313\*10^6/5000 = 303 Ohm (Can use 300, 301 or 309 Ohm)
+
+For 30 kHz:
+
+R = 1.591\*10^6/30000 = 53 Ohm
+
+R = 1.51313\*10^6/30000 = 50 Ohm
+
+For 60 kHz, divide above values by 2.
