@@ -59,16 +59,9 @@ R = 1.51313\*10^6/60 = 25.2K (Design uses 26.7K)
 
 This design is currently being tested.
 
-For 5 kHz:
+For 40 kHz:
 
-R = 1.591\*10^6/5000 = 318 Ohm (Can use 316 Ohm)
+R = 1.591\*10^6/40000 = 39.8 Ohm (Can use 39 Ohm)
 
-R = 1.51313\*10^6/5000 = 303 Ohm (Can use 300, 301 or 309 Ohm)
+R = 1.51313\*10^6/5000 = 37.8 Ohm (Can use 39 Ohm)
 
-For 30 kHz:
-
-R = 1.591\*10^6/30000 = 53 Ohm
-
-R = 1.51313\*10^6/30000 = 50 Ohm
-
-For 60 kHz, divide above values by 2.
