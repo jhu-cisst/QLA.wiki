@@ -63,5 +63,5 @@ For 40 kHz:
 
 R = 1.591\*10^6/40000 = 39.8 Ohm (Can use 39 Ohm)
 
-R = 1.51313\*10^6/5000 = 37.8 Ohm (Can use 39 Ohm)
+R = 1.51313\*10^6/40000 = 37.8 Ohm (Can use 39 Ohm)
 
