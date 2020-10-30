@@ -18,7 +18,7 @@ Breaking analog  control loop:
 OR 
 Remove C74 (100nF) and insert 191kOhm between pin1 & pin3 of the OPAMP U38A (if THT resistor available)!
 Choose 1 way.
-4)	Insert 191kOhm from U38A pin4 (+ terminal) to U39A pin 4 (+ terminal), best done on the backside
+4)	Insert 191kOhm from U38A pin4 (non-inverting terminal) to U39A pin 4 (non-inverting terminal), best done on the backside
 
 ## Adapting motor feedback filter cut-off frequency to 40kHz:
 1)	Replace R54 by 39Ohm
