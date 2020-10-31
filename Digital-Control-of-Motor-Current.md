@@ -1,5 +1,9 @@
 This page contains instructions for modifying a QLA board to enable digital current control on the FPGA, rather than via analog hardware.
 
+DO NOT FOLLOW THESE INSTRUCTIONS UNLESS YOU REALLY KNOW WHAT YOU ARE DOING!
+
+Note that digital current control requires an updated firmware, which is currently available in the `feature-digital-control` branch of the [mechatronics firmware](https://github.com/jhu-cisst/mechatronics-firmware/tree/feature-digital-control).
+
 # Block diagrams
 
 ## Block diagram of original circuit with analog motor current control
