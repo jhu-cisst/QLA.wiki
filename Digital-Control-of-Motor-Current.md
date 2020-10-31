@@ -8,7 +8,11 @@ Note that digital current control requires an updated firmware, which is current
 
 ## Block diagram of original circuit with analog motor current control
 
+![Analog contol circuit](assets/Block_diagram_analog_control.png)
+
 ## Block diagram of new circuit with digital motor current control
+
+![Digital contol circuit](assets/Block_diagram_digital_control.png)
 
 # Step-by-step instructions
 
