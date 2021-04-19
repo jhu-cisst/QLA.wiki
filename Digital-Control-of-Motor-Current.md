@@ -4,7 +4,7 @@ DO NOT FOLLOW THESE INSTRUCTIONS UNLESS YOU REALLY KNOW WHAT YOU ARE DOING!
 
 Incompatibilities between the hardware and firmware or incorrect hardware modifications can lead to destruction!
 
-Note that digital current control requires an updated firmware, which is currently available in the `feature-digital-control` branch of the [mechatronics firmware](https://github.com/jhu-cisst/mechatronics-firmware/tree/feature-digital-control).
+Note that digital current control requires an updated firmware, which is currently available in the `feature-digital-control` branch of the [mechatronics firmware](https://github.com/jhu-cisst/mechatronics-firmware/tree/feature-digital-control). There is a corresponding `feature-digital-control` branch of the [mechatronics software](https://github.com/jhu-cisst/mechatronics-software/tree/feature-digital-control) repository.
 
 # Block diagrams
 
