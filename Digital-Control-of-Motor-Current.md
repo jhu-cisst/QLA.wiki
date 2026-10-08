@@ -1,8 +1,10 @@
-This page contains instructions for modifying a QLA board to enable digital current control on the FPGA, rather than via analog hardware.
+This page contains instructions for modifying a QLA board (prior to Rev 1.5) to enable digital current control on the FPGA, rather than via analog hardware.
 
 DO NOT FOLLOW THESE INSTRUCTIONS UNLESS YOU REALLY KNOW WHAT YOU ARE DOING!
 
 Incompatibilities between the hardware and firmware or incorrect hardware modifications can lead to destruction!
+
+Note that QLA 1.5+ already includes these hardware modifications, with an analog switch to enable the firmware to switch between analog and digital control. The default is to use analog control, for backward compatibility.
 
 Note that digital current control requires an updated firmware, which is currently available in the `feature-digital-control` branch of the [mechatronics firmware](https://github.com/jhu-cisst/mechatronics-firmware/tree/feature-digital-control). There is a corresponding `feature-digital-control` branch of the [mechatronics software](https://github.com/jhu-cisst/mechatronics-software/tree/feature-digital-control) repository.
 
